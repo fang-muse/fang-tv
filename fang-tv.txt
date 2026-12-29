@@ -1,3 +1,58 @@
+🌊港澳台精选,#genre#
+凤凰中文,http://r.jdshipin.com/cCCzW
+凤凰中文,http://playtv-live.ifeng.com/live/06OLEGEGM4G_audio.m3u8
+凤凰资讯,http://r.jdshipin.com/0Rp07
+凤凰资讯,http://php.jdshipin.com/TVOD/iptv.php?id=fhzx
+凤凰卫视台,http://php.jdshipin.com/TVOD/iptv.php?id=fhzw
+TVB无线新闻,http://r.jdshipin.com/CkuBd
+TVB翡翠台,http://r.jdshipin.com/qClQf
+TVB翡翠台,http://r.jdshipin.com/qrfbg
+华丽翡翠台,http://php.jdshipin.com/TVOD/iptv.php?id=huali2
+TVB明珠台,http://r.jdshipin.com/ZQ4kN
+TVB Plus,http://r.jdshipin.com/Nr5jq
+港台电视31,http://php.jdshipin.com:8880/TVOD/iptv.php?id=rthk31
+港台电视31,https://cdn5.163189.xyz/live/rthk31/stream.m3u8
+港台电视32,http://php.jdshipin.com:8880/TVOD/iptv.php?id=rthk32
+港台电视32,https://cdn5.163189.xyz/live/rthk32/stream.m3u8
+TVB娱乐新闻台,http://php.jdshipin.com/TVOD/iptv.php?id=tvbylxw
+TVB星河,http://r.jdshipin.com/Voac4
+台视新闻,http://38.64.72.148/hls/modn/list/4013/chunklist1.m3u8
+大立电视台,http://www.dalitv.com.tw:4568/live/dali/index.m3u8
+星空卫视,http://116.77.33.98:44330/tsfile/live/1012_1.m3u8?key=txiptv&playlive=0&authid=0
+美亚C+,http://ottproxy2.ist.ooo/livehls/MOB-U1-NO/03.m3u8
+人间卫视,http://61.216.67.119:1935/bltvhd/bltv1/chunklist_w1266569526.m3u
+VIUTV,http://r.jdshipin.com/vSJvl
+VIUTV,http://r.jdshipin.com/TcKr2
+HOY TV,http://r.jdshipin.com/sFw4S
+HOY TV,http://php.jdshipin.com/TVOD/iptv.php?id=hoytv
+港台電視31,https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8
+翡翠台,http://r.jdshipin.com/GeWKr
+翡翠台,http://php.jdshipin.com:8880/TVOD/iptv.php?id=fct4
+翡翠台,http://php.jdshipin.com:8880/TVOD/iptv.php?id=fct
+明珠台,http://php.jdshipin.com/TVOD/iptv.php?id=mzt
+明珠台,https://live2.tensila.com/pearl-v-1.pearlfm/hls/live/mystream.m3u8
+ViuTV,http://php.jdshipin.com/TVOD/iptv.php?id=viutv2
+ViuTV,http://php.jdshipin.com/TVOD/iptv.php?id=viutv
+HOY TV,https://liveopen.siliconweb.com/openTvLive/liveopen/playlist.m3u8
+港台電視32,http://45.192.97.170:8880/play/1203.m3u8
+有線新聞台,http://61.10.2.140:80/live_freedirect/freehd209_h.live/chunklist_w135209556.m3u8
+有線新聞台,http://61.10.2.141/live_freedirect/freehd209_h.live/playlist.m3u8
+有線新聞台,http://61.10.2.141/live_freedirect/hd110_h.live/playlist.m3u8
+TVB Plus,https://cdn3.indevs.in/stream/tvb/tvbp/
+TVB星河,https://cdn3.indevs.in/stream/live/tvbxh/
+人间卫视,https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/playlist.m3u8
+人间卫视,https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/chunklist_w511254805.m3u8
+明珠台,https://cdn3.indevs.in/stream/tvb/mzt/
+澳门莲花卫视,https://37rgxrlbwv370sk6f1s.traesite.cn/lotus/live.m3u8
+翡翠台 4K,https://cdn3.indevs.in/stream/tvb/fct4k/
+Now 70's,https://lightning-now70s-samsungnz.amagi.tv/playlist.m3u8
+Now 80's,https://lightning-now80s-samsungnz.amagi.tv/playlist.m3u8
+Now 80s,https://lightning-now80s-samsunguk.amagi.tv/playlist.m3u8
+TVBS亚洲,http://38.64.72.148:80/hls/modn/list/4005/playlist.m3u8
+TVBS亚洲,http://38.64.72.148/hls/modn/list/4005/chunklist0.m3u8
+无线新闻,https://h5cdn3.kylintv.tv/live/tvbnews_iphone.m3u8
+东森超视,http://38.64.72.148:80/hls/modn/list/2013/chunklist1.m3u8
+TVBS-Asia (1080p),http://38.64.72.148/hls/modn/list/4005/playlist.m3u8
 央视频道,#genre#
 CCTV-1 综合,https://iptv.catvod.com/live/cctv1.m3u8?h=3c384edd105ac17260a28f9b819979f9&e=1798535827
 CCTV-1 综合,https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-1-HQ/G_CCTV-1-HQ.m3u8
@@ -34,15 +89,8 @@ CGTN记录,https://english-livetx.cgtn.com/hls/yypdjlctzb_hd.m3u8
 CGTN记录,https://0472.org/hls/cgtnd.m3u8
 CGTN阿语,https://0472.org/hls/cgtna.m3u8
 港澳台频道,#genre#
-TVB Plus,https://cdn3.indevs.in/stream/tvb/tvbp/
-TVB星河,https://cdn3.indevs.in/stream/live/tvbxh/
 WXTV (480p),https://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/chunklist_w1177047531.m3u8
-人间卫视,https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/playlist.m3u8
-人间卫视,https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/chunklist_w511254805.m3u8
-明珠台,https://cdn3.indevs.in/stream/tvb/mzt/
-澳门莲花卫视,https://37rgxrlbwv370sk6f1s.traesite.cn/lotus/live.m3u8
 翡翠台,https://cdn3.indevs.in/stream/tvb/fct/
-翡翠台 4K,https://cdn3.indevs.in/stream/tvb/fct4k/
 广东频道,#genre#
 大湾区卫视,https://37rgxrlbwv370sk6f1s.traesite.cn/gdtv/nfws.m3u8
 大湾区卫视（海外版）,https://37rgxrlbwv370sk6f1s.traesite.cn/gdtv/gdgj.m3u8
@@ -214,23 +262,11 @@ CETV-1,http://38.75.136.137:98/gslb/dsdqpub/cetv1hd.m3u8?auth=testpub
 大湾区卫视,http://198.204.228.26/live/nfws.m3u8
 大湾区卫视,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=nfws
 🌊港·澳·台,#genre#
-翡翠台,http://r.jdshipin.com/qClQf
-翡翠台,http://r.jdshipin.com/qrfbg
-凤凰资讯,http://r.jdshipin.com/0Rp07
-凤凰资讯,http://php.jdshipin.com/TVOD/iptv.php?id=fhzx
 凤凰香港,http://r.jdshipin.com/yDoTN
 凤凰香港,http://r.jdshipin.com/NfC0f
 凤凰香港,http://php.jdshipin.com/TVOD/iptv.php?id=fhhk
-TVBS亚洲,http://38.64.72.148:80/hls/modn/list/4005/playlist.m3u8
-TVBS亚洲,http://38.64.72.148/hls/modn/list/4005/chunklist0.m3u8
 纬来体育,https://epg.pw/stream/8855a9936e37e608a0ec8a014cce1673dee9c5d68d560da376cc92e5edef2b25.m3u8
 纬来体育,https://epg.pw/stream/ab6df63b64d0cc44a1f4f029ed847a26fa54a7aebd455578fb05a63f02c22f4b.m3u8
-Viutv,http://r.jdshipin.com/vSJvl
-Viutv,http://r.jdshipin.com/TcKr2
-Viutv,http://php.jdshipin.com/TVOD/iptv.php?id=viutv
-无线新闻,https://h5cdn3.kylintv.tv/live/tvbnews_iphone.m3u8
-无线新闻,http://r.jdshipin.com/CkuBd
-东森超视,http://38.64.72.148:80/hls/modn/list/2013/chunklist1.m3u8
 🎬电影频道,#genre#
 CHC家庭影院,http://192.151.150.154/live/chcjt.m3u8
 CHC家庭影院,http://107.150.60.122/live/chcjt.m3u8
@@ -240,7 +276,6 @@ CHC动作电影,http://38.75.136.137:98/gslb/dsdqpub/chcdz.m3u8?auth=testpub
 NewTV动作电影,https://iptv.catvod.com/live.php?id=NewTV%E5%8A%A8%E4%BD%9C%E7%94%B5%E5%BD%B1
 黑莓电影,https://epg.pw/stream/ffcb6572863f0745a7369fbd9d901f1dfd0ab8fab8bad8bebb4e01c90b303c47.m3u8
 经典电影,https://goodiptv.club/douyu/6091425
-无线星河,http://r.jdshipin.com/Voac4
 🏀体育频道,#genre#
 广东体育,http://r.jdshipin.com/LiYdg
 广东体育,https://epg.pw/stream/7b470f9fc5c305db0c8622117b7b25ca00eb35ba3e93e865cf0ff9df5c736681.m3u8
@@ -252,14 +287,11 @@ NewTV动作电影,https://iptv.catvod.com/live.php?id=NewTV%E5%8A%A8%E4%BD%9C%E7
 足球频道,https://epg.pw/stream/c7df950876e6a1ceb8be74ee86f9f702cebbbae29f1d15124ef8f86fd43161cf.m3u8
 🌊港·澳·台·香港,#genre#
 Pet Club TV (1080p),https://petclub-samsungaus.amagi.tv/playlist.m3u8
-RTHK TV 31 (1080p) [Geo-blocked],https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8
 🌊港·澳·台·台湾,#genre#
 CGNTV Chinese (1080p),https://d3e05csss9c272.cloudfront.net/out/v1/f0bf71c57581470fb9379f603e8f5d83/CGNWebLiveCN.m3u8
-Dali TV (720p),http://www.dalitv.com.tw:4568/live/dali/index.m3u8
 Good 2 (720p),https://live.streamingfast.net/osmflivech2.m3u8
 Good TV (Taiwan) (720p) [Not 24/7],https://live.streamingfast.net/osmflivech1.m3u8
 NTD TV Asia-Pacific,https://live.ntdtv.com/aplive200/playlist.m3u8
 Supreme Master TV (720p),https://lbs-us1.suprememastertv.com/720p.m3u8
 Taiwan Indigenous TV (720p),https://streamipcfapp.akamaized.net/live/_definst_/live_720/key_b1500.m3u8
 TTV News [Not 24/7],https://hzbq8pjnoxu7ez0.wcetv.com/hls/master-ttvnews.m3u8
-TVBS-Asia (1080p),http://38.64.72.148/hls/modn/list/4005/playlist.m3u8
