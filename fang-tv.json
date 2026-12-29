@@ -2,13 +2,27 @@
   "spider": "",
   "lives": [
     {
-      "name": "fang直播",
+      "name": "fang直播1",
       "type": 0,
-      "url": "https://gcore.jsdelivr.net/gh/fang-muse/fang-tv@main/fang-tv.m3u",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/fang-muse/fang-tv/main/fang-tv.txt",
       "playerType": 1,
       "ua": "okhttp/3.15",
       "epg": "http://epg.112114.xyz/?ch={name}&date={date}",
       "logo": "https://epg.112114.xyz/logo/{name}.png"
+    },
+    {
+      "name": "fang直播2",
+      "type": 0,
+      "url": "https://fastly.jsdelivr.net/gh/fang-muse/fang-tv@main/fang-tv.m3u",
+      "playerType": 1,
+      "ua": "okhttp/3.15"
+    },
+    {
+      "name": "fang直播3",
+      "type": 0,
+      "url": "https://gcore.jsdelivr.net/gh/fang-muse/fang-tv@main/fang-tv.m3u",
+      "playerType": 1,
+      "ua": "okhttp/3.15"
     }
   ],
   "sites": []
