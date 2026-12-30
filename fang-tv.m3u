@@ -711,6 +711,8 @@ http://70.39.201.210/gatt?id=gat%3A%3Anow-baogu-y
 http://70.39.201.210/gatt?id=gat%3A%3Anow-superstars-y
 #EXTINF:-1 group-title="🌊港·澳·台·香港",now Chinese Drama Channel
 http://70.39.201.210/gatt?id=gat%3A%3Anow-chinese-drama
+#EXTINF:-1 group-title="🌊港·澳·台·香港",Pearl
+http://27.41.251.17:1080/hls/568/index.m3u8
 #EXTINF:-1 group-title="🌊港·澳·台·香港",Pet Club TV (1080p)
 https://petclub-samsungaus.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="🌊港·澳·台·香港",Phoenix Chinese Channel (720p)
